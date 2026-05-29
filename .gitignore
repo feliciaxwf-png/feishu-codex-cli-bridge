@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+
+# Local Feishu/Codex bridge state and secrets
+.feishu-codex-cli-bridge/
+config.json
+app-*.json
+sessions.json
+processes.json
+workspaces.json
+media/
+
+# Package/test output
+*.tgz
+coverage/
+.nyc_output/
+
+# Editor/system files
+.idea/
+.vscode/

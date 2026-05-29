@@ -1,0 +1,11 @@
+{
+  "appId": "cli_xxxxxxxxxxxxxxxx",
+  "appSecret": "replace-with-your-feishu-app-secret",
+  "codexBin": "codex",
+  "defaultCwd": "/absolute/path/to/your/workspace",
+  "requireMentionInGroup": true,
+  "ackDelayMs": 0,
+  "debounceMs": 2000,
+  "replyMode": "text",
+  "cardColor": "blue"
+}

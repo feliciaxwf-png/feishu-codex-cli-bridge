@@ -1,0 +1,53 @@
+{
+  "name": "feishu-codex-cli-bridge",
+  "version": "0.1.0",
+  "description": "A lightweight Feishu/Lark bridge for local Codex CLI.",
+  "type": "module",
+  "homepage": "https://github.com/feliciaxwf-png/feishu-codex-cli-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/feliciaxwf-png/feishu-codex-cli-bridge/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feliciaxwf-png/feishu-codex-cli-bridge.git"
+  },
+  "bin": {
+    "feishu-codex": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/cli.ts --format esm --dts --clean",
+    "dev": "tsx src/cli.ts",
+    "pack:check": "npm pack --dry-run",
+    "prepack": "npm run build",
+    "start": "tsx src/cli.ts run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.65.0",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "codex",
+    "feishu",
+    "lark",
+    "cli",
+    "bridge"
+  ],
+  "license": "MIT"
+}
